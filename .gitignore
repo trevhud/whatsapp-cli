@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Sensitive — WhatsApp auth/session data and cached messages
+auth_store/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# User data — local message database
+data/
+
+# Build
+dist/
+build/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
